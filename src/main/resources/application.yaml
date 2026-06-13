@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: pacer
+  main:
+    web-application-type: none
+    banner-mode: "off"
+    log-startup-info: false
+
+  ai:
+    ollama:
+      chat:
+        model: qwen2.5:3b
+
+
+logging:
+  pattern:
+    console: "%msg%n"
